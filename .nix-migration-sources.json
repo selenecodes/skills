@@ -1,0 +1,22 @@
+{
+  "mattpocock/skills": {
+    "revision": "ed37663cc5fbef691ddfecd080dff42f7e7e350d",
+    "paths": [
+      "skills/engineering",
+      "skills/productivity"
+    ]
+  },
+  "cloudflare/security-audit-skill": {
+    "revision": "8bac42001ddd90a4dcd8d5a5045199283a8eba75",
+    "paths": [
+      "skills/security-audit"
+    ]
+  },
+  "cursor/plugins": {
+    "revision": "60c641e4fad674784b30abcf9f8915dea39df38d",
+    "paths": [
+      "pstack/skills"
+    ],
+    "note": "pstack files overlaid the other skills in the Nix bundle"
+  }
+}
