@@ -1,6 +1,11 @@
 {
   "version": 1,
   "entries": {
+    "_DietrichGebert-ponytail": {
+      "source": "https://github.com/DietrichGebert/ponytail.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "_mattpocock-skills": {
       "source": "https://github.com/mattpocock/skills.git",
       "tracked": true,
@@ -11,5 +16,10 @@
       "tracked": true,
       "branch": "main"
     }
+  },
+  "audit_accepted": {
+    "_DietrichGebert-ponytail": [
+      "3d7ed33f986c8cc3860960c765926f017f2239f93afab5e888f3a68d27a9b018"
+    ]
   }
 }
