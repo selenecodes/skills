@@ -1,16 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "_DietrichGebert-ponytail": {
-      "source": "https://github.com/DietrichGebert/ponytail.git",
-      "tracked": true,
-      "branch": "main"
-    },
-    "_data_en_ai_lab-public-templates-skills": {
-      "source": "https://gitlab.at.rws.nl/data_en_ai_lab/public/templates/skills.git",
-      "tracked": true,
-      "branch": "main"
-    },
     "_mattpocock-skills": {
       "source": "https://github.com/mattpocock/skills.git",
       "tracked": true,
